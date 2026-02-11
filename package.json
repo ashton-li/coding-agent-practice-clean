@@ -1,0 +1,53 @@
+{
+  "name": "coding-agent-practice-clean",
+  "version": "1.0.0",
+  "description": "OpenClaw coding-agent技能练习项目 - 完整的任务管理系统",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "build": "webpack --mode production",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [
+    "openclaw",
+    "coding-agent",
+    "practice",
+    "express",
+    "rest-api",
+    "validation",
+    "logging",
+    "config-management"
+  ],
+  "author": "Ashton",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "lodash": "^4.17.21",
+    "moment": "^2.29.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.50.0",
+    "prettier": "^3.0.2",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashton-li/coding-agent-practice-clean.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ashton-li/coding-agent-practice-clean/issues"
+  },
+  "homepage": "https://github.com/ashton-li/coding-agent-practice-clean#readme"
+}
